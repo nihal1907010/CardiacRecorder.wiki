@@ -17,7 +17,6 @@ Welcome to the CardiacRecorder project! This is an Android application designed 
 - Record and monitor heart rate data.
 - View historical data and analyze trends.
 - User-friendly interface for easy navigation.
-- Integration with continuous integration testing for maintaining code quality.
 - Unit testing for ensuring the app's functionality.
 - UI testing to validate the user interface design.
 
