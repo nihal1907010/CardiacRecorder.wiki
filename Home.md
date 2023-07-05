@@ -22,7 +22,7 @@ Welcome to the CardiacRecorder project! This is an Android application designed 
 
 ## Important Links
 
-- [UML Diagram](link_to_uml_diagram): View the system architecture and component relationships.
+- [UML Diagram](https://github.com/mubtashim32/CardiacRecorder/wiki/UML-Diagram): View the system architecture and component relationships.
 - [Task Distributions](link_to_task_distributions): Detailed breakdown of tasks assigned to team members.
 - [JavaDoc](link_to_javadoc): Documentation for the codebase.
 - [Mockup](link_to_mockup): Visual representation of the app's design.
