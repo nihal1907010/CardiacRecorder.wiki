@@ -30,7 +30,6 @@ Welcome to the CardiacRecorder project! This is an Android application designed 
 ## Videos
 
 - [Final Project Video](link_to_final_project_video): Watch the final 'CardiacRecorder' app demo showcasing its features and functionality.
-- [Testing Video (UI, Intent, Continuous Integration Testing)](link_to_testing_video): This video demonstrates the UI testing, intent testing, and continuous integration testing performed on the app.
-- [UI Testing Video](link_to_ui_testing_video): Check out this video to see the UI testing process for the app, ensuring a smooth user experience.
-- [Unit and Continuous Integration Testing Video](link_to_unit_ci_testing_video): This video combines unit testing and continuous integration testing, ensuring code quality and stability.
+- [Testing Video (UI, Intent Testing)](link_to_testing_video): This video demonstrates the UI testing, intent testing performed on the app.
+- [Unit Testing Video](link_to_unit_ci_testing_video): This video combines unit testing and continuous integration testing, ensuring code quality and stability.
 
