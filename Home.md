@@ -39,7 +39,7 @@ Welcome to the CardiacRecorder project! This is an Android application designed 
 
 ## Videos
 
-- [Final Project Video](link_to_final_project_video): Watch the final 'CardiacRecorder' app demo showcasing its features and functionality.
-- [Testing Video (UI, Intent Testing)](https://drive.google.com/file/d/16z4h030h_VkwD-Lr3HTvxyM7b-u43kGE/view?usp=drivesdk): This video demonstrates the UI testing, intent testing performed on the app.
+- [Final Project Video](https://drive.google.com/file/d/16z4h030h_VkwD-Lr3HTvxyM7b-u43kGE/view?usp=drivesdk): Watch the final 'CardiacRecorder' app demo showcasing its features and functionality.
+- [Testing Video (UI, Intent Testing)](https://drive.google.com/file/d/17LKnesaf_VkS0EuKx-gE8JIqNQ8EQnTL/view?usp=drivesdk): This video demonstrates the UI testing, intent testing performed on the app.
 - [Unit Testing Video](https://drive.google.com/file/d/16b8Gn3PKwQCgDloKKtJRHTjBABg6T-UU/view?usp=sharing)
 
