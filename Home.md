@@ -22,10 +22,10 @@ Welcome to the CardiacRecorder project! This is an Android application designed 
 
 ## Important Links
 
-- [UML Diagram](https://github.com/mubtashim32/CardiacRecorder/wiki/UML-Diagram): View the system architecture and component relationships.
-- [Task Distributions](https://github.com/mubtashim32/CardiacRecorder/wiki/Task-distribution): Detailed breakdown of tasks assigned to team members.
-- [JavaDoc](https://github.com/mubtashim32/CardiacRecorder/tree/main/JavaDoc): Documentation for the codebase.
-- [Mockup](https://github.com/mubtashim32/CardiacRecorder/assets/60877162/d11402aa-15f7-4e67-a25e-a6a255bb4a02): Visual representation of the app's design.
+## [UML Diagram](https://github.com/mubtashim32/CardiacRecorder/wiki/UML-Diagram): View the system architecture and component relationships.
+## [Task Distributions](https://github.com/mubtashim32/CardiacRecorder/wiki/Task-distribution): Detailed breakdown of tasks assigned to team members.
+## [JavaDoc](https://github.com/mubtashim32/CardiacRecorder/tree/main/JavaDoc): Documentation for the codebase.
+## [Mockup](https://github.com/mubtashim32/CardiacRecorder/assets/60877162/d11402aa-15f7-4e67-a25e-a6a255bb4a02): Visual representation of the app's design.
 
 ## Videos
 
